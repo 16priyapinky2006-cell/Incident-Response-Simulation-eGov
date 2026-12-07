@@ -1,0 +1,15 @@
+time,phase,event,actor,mitre
+09:42,Preparation,Phishing email 'Password expiry' delivered to 4 staff,Mail gateway,-
+09:47,Attack,Clerk enters password on fake login page,Attacker,T1566 / T1078
+10:05,Attack,"Login to staff portal from unknown IP 198.51.100.77 (Medium alert, not triaged)",Attacker,T1078
+10:15,Attack,"Bulk export of 4,200 application records (Critical alert)",Attacker,T1213 / T1030
+10:21,Detection,SOC analyst acknowledges Critical alert,SOC analyst,-
+10:24,Analysis,"Incident declared, severity Critical, incident commander assigned",Incident commander,-
+10:31,Containment,"Account disabled, sessions killed, IP blocked at firewall",IT operations,-
+10:38,Containment,CISO and Head of Society informed,Incident commander,-
+10:50,Analysis,Logs copied and hashed as evidence,SOC analyst,-
+11:20,Analysis,"Scope confirmed: 4,200 records (names, application IDs, phone). No ID images",SOC analyst,-
+11:45,Reporting,Incident reported to CERT-In,CISO,-
+12:30,Eradication,"Phishing domain blocked, mail removed from 3 mailboxes, password reset",IT operations,-
+14:00,Recovery,"Account restored with MFA, enhanced monitoring for 7 days",IT operations,-
+16:30,Lessons,"Review meeting held, actions assigned",Incident commander,-
